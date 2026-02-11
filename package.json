@@ -1,0 +1,42 @@
+{
+  "name": "casl",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev:watch": "nodemon --signal SIGTERM ./dist/index.js",
+    "build:watch": "tsc -w & nodemon ./dist/index.js",
+    "build": "tsc",
+    "start": "node ./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "imports": {
+    "#routers/*": "./dist/routes/*",
+    "#controllers/*": "./dist/controllers/*",
+    "#services/*": "./dist/services/*",
+    "#models/*": "./dist/models/*",
+    "#schemas/*": "./dist/schemas/*",
+    "#repositories/*": "./dist/repositories/*",
+    "#types/*": "./dist/types/*",
+    "#utils/*": "./dist/utils/*"
+  },
+  "dependencies": {
+    "@casl/ability": "^6.7.5",
+    "awilix": "^12.0.5",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "mongoose": "^9.1.4",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/swagger-jsdoc": "^6.0.4",
+    "nodemon": "^3.1.11",
+    "typescript": "^5.9.3"
+  }
+}

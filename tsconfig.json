@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "resolvePackageJsonExports": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "removeComments": false,
+    "allowSyntheticDefaultImports": true,
+    "target": "ES2024",
+    "outDir": "./dist",
+    "baseUrl": "./src",
+    "incremental": true,
+    "skipLibCheck": true,
+    "strictNullChecks": true,
+    "forceConsistentCasingInFileNames": true,
+    "noImplicitAny": false,
+    "strictBindCallApply": false,
+    "noFallthroughCasesInSwitch": false,
+    "paths": {
+      "#routers/*": ["routes/*"],
+      "#controllers/*": ["controllers/*"],
+      "#services/*": ["services/*"],
+      "#models/*": ["models/*"],
+      "#schemas/*": ["schemas/*"],
+      "#repositories/*": ["repositories/*"],
+      "#types/*": ["types/*"],
+      "#utils/*": ["utils/*"]
+    }
+  }
+}
